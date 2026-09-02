@@ -1,5 +1,5 @@
 # Hi, I'm vermeerwork-ui! 👋
-### IT Support Specialist | Infrastructure Lab Builder
+### IT Support | Infrastructure Lab Builder
 
 An IT Support professional dedicated to continuous technical advancement. To expand my capabilities beyond day-to-day desktop support, I have built a dedicated home lab infrastructure environment using Oracle VM VirtualBox. Through these hands-on sandbox environments, I actively practice deploying and administering enterprise systems—including osTicket on Linux Ubuntu and Active Directory on Windows Server—to mirror real-world corporate IT infrastructure workflows.
 ---
