@@ -10,8 +10,8 @@ Below is a central index of my structural home labs, designed to simulate enterp
 
 | Lab Project Archive | Core Environment / OS | Highlighted Competencies & Tickets Solved |
 | :--- | :--- | :--- |
-| [📁 Open-Source IT Helpdesk Ticketing Lab](https://github.com) | **Linux (Ubuntu)** <br> Docker / PHP | • **Web Server Deployment:** Provisioned scalable containerized architecture.<br>• **SLA Configuration:** Managed priority ticket matrices and routing tables.<br>• **Helpdesk Workflows:** Engineered complete ticket lifecycles from intake to resolution. |
-| [📁 Active Directory & Workstation Sandbox](https://github.com) | **Windows Server 2022/2025** <br> Windows 11 Pro | • **Identity & Access Management (IAM):** Provisioned OUs, user groups, and password rules.<br>• **Network Infrastructure:** Managed static IP mapping, internal vSwitches, and DNS loops.<br>• **Group Policy Management:** Created GPOs to restrict system access across endpoints. |
+| [📁 Open-Source IT Helpdesk Ticketing Lab](https://github.com/IT-Helpdesk-Home-Lab) | **Linux (Ubuntu)** <br> Docker / PHP | • **Web Server Deployment:** Provisioned scalable containerized architecture.<br>• **SLA Configuration:** Managed priority ticket matrices and routing tables.<br>• **Helpdesk Workflows:** Engineered complete ticket lifecycles from intake to resolution. |
+| [📁 Active Directory & Workstation Sandbox](https://github.com/Active-Directory-Helpdesk-Lab) | **Windows Server 2022/2025** <br> Windows 11 Pro | • **Identity & Access Management (IAM):** Provisioned OUs, user groups, and password rules.<br>• **Network Infrastructure:** Managed static IP mapping, internal vSwitches, and DNS loops.<br>• **Group Policy Management:** Created GPOs to restrict system access across endpoints. |
 
 ---
 
