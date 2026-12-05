@@ -25,46 +25,29 @@ A collection of hands-on IT infrastructure and technical support projects design
 
 
 
+
 ## 💻 Technical Skills
 
-- **Directory Services:** Active Directory Domain Services (AD DS), Active Directory Users and Computers (ADUC), domain authentication, and Group Policy.
-- **Operating Systems:** Windows Server 2022, Windows 11 Pro, and Ubuntu Linux.
-- **Networking:** TCP/IP, IPv4 addressing, DNS, DHCP, host-only networking, and network troubleshooting.
-- **Virtualization:** Oracle VirtualBox and virtual machine administration.
+- **Directory Services:** Active Directory Domain Services (AD DS), ADUC, organizational units, user administration, domain authentication, and Group Policy.
+- **Operating Systems:** Windows Server, Windows 11 Pro, and Ubuntu Linux.
+- **Networking:** TCP/IP, IPv4 addressing, DNS, DHCP, and network troubleshooting.
+- **Virtualization and Containers:** Oracle VirtualBox, Docker, and Docker Compose.
 - **IT Service Management:** osTicket, incident management, ticket prioritization, and SLA configuration.
-- **Administration Tools:** PowerShell, Command Prompt, Server Manager, DNS Manager, DHCP Manager, and Docker Compose.
-
-
-### Networking
-- TCP/IP and IPv4 addressing
-- DNS and DHCP configuration
-- Network connectivity troubleshooting
-- VirtualBox host-only networking
-
-### IT Service Management
-- osTicket administration
-- Incident and service request management
-- Ticket prioritization
-- Service Level Agreements (SLAs)
-
-### Virtualization and Operating Systems
-- Oracle VirtualBox
-- Ubuntu Linux
-- Docker
-- Windows Server
-
-### Administration and Troubleshooting Tools
-- Windows PowerShell
-- Windows Command Prompt
-- Server Manager
-- DNS Manager
-- DHCP Manager
-- Group Policy Management Console
+- **Administration and Diagnostics:** PowerShell, Command Prompt, Server Manager, DNS Manager, DHCP Manager, and Group Policy Management Console.
 
 ## Current Focus
 
 - Active Directory identity and access management
 - Group Policy and endpoint security
+- Windows workstation administration
+- Helpdesk incident simulation and troubleshooting
+- Infrastructure security hardening
+
+## Professional Interests
+
+IT Support | Desktop Support | Service Desk |
+Windows System Administration | IT Infrastructure
+
 - Windows workstation administration
 - Helpdesk incident simulation and troubleshooting
 - Infrastructure security hardening
