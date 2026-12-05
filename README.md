@@ -1,5 +1,5 @@
 
-# Hi, I'm vermeerwork-ui 👋
+# Hi, I'm vermeer 👋
 
 **IT Support | Windows Administration | IT Infrastructure**
 
